@@ -1,0 +1,112 @@
+{
+  "item": {
+    "id": "com.whitebearovo.dolingo",
+    "restype": "quick_app",
+    "name": "多鄰單詞",
+    "description": "「多鄰單詞」是專為小米穿戴裝置打造的腕上英語闖關快應用，採用類多鄰國遊戲化模式，讓你抬腕利用碎片時間高效背單字。應用內建完整離線三大詞庫，收錄逾一萬兩千個核心詞彙，涵蓋高考、四級與六級，無須連網隨時開練。每關融合英譯中、中譯英與短語填空三種題型，搭配紅心生命值、連擊獎勵、錯題自動重練、錯題強化本與每日連勝打卡，並記錄各詞庫掌握進度。純黑護眼介面結合震動反饋，自適配手環窄屏、方屏與圓屏手錶。",
+    "preview": [
+      "media/band10-01-home.png",
+      "media/band10-02-quiz.png",
+      "media/band10-03-quiz-feedback.png",
+      "media/band10-04-courses.png",
+      "media/band10-05-stats.png",
+      "media/band10-06-mistakes.png",
+      "media/bandpro-01-home.png",
+      "media/bandpro-02-quiz.png"
+    ],
+    "icon": "media/app-logo.png",
+    "cover": "media/cover-3x2.webp",
+    "author": [
+      {
+        "name": "mahirusaikou",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.whitebearovo.dolingo.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
